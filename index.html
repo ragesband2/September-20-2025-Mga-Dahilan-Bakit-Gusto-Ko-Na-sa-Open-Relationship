@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Relationship vs Closed Relationship</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px 0;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #444;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin-bottom: 40px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #ff9a9e;
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #f9f9f9;
+        }
+
+        .reason-row {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .reason-row:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .image-cell img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            display: none;
+            transition: all 0.5s ease;
+        }
+
+        .text-content {
+            transition: all 2s ease;
+            position: relative;
+        }
+
+        .glow-effect {
+            animation: glow 3s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { 
+                filter: hue-rotate(0deg) saturate(100%); 
+                box-shadow: 0 0 5px #ff9a9e; 
+            }
+            to { 
+                filter: hue-rotate(360deg) saturate(150%); 
+                box-shadow: 0 0 20px #ff9a9e, 0 0 30px #ff9a9e; 
+            }
+        }
+
+        .color-cycle {
+            animation: colorCycle 4s infinite;
+        }
+
+        @keyframes colorCycle {
+            0% { color: #ff9a9e; }
+            25% { color: #fad0c4; }
+            50% { color: #a18cd1; }
+            75% { color: #fbc2eb; }
+            100% { color: #ff9a9e; }
+        }
+
+        .voice-button {
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .voice-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(255,154,158,0.4);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+            color: white;
+            border-radius: 10px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 { font-size: 2em; }
+            th, td { padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mga Dahilan Bakit Gusto Ko Na sa Open Relationship</h1>
+            <p class="subtitle">Pagkumpara sa Tradisyonal na Relasyong Monogamo at Bigamo</p>
+        </header>
+
+        <div class="table-container">
+            <table id="relationshipTable">
+                <thead>
+                    <tr>
+                        <th>Pangalan ng Era</th>
+                        <th>Deskripsyon</th>
+                        <th>Mga Problema</th>
+                        <th>Mga Benefit sa Open Relationship</th>
+                        <th>Tampok na Larawan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="reason-row" data-reason="1">
+                        <td><strong>Monogamy Era</strong></td>
+                        <td class="text-content">Isang lalaki, isang babae na relasyon.</td>
+                        <td class="text-content">Limitadong pagkakataon, pagkahumaling, limitadong kaligayahan.</td>
+                        <td class="text-content">Walang limitasyon, mas malawak na pagkakataon para sa kaligayahan.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/monogamy/300/200.jpg" alt="Monogamy"></td>
+                    </tr>
+                    
+                    <tr class="reason-row" data-reason="2">
+                        <td><strong>Bigamy Era</strong></td>
+                        <td class="text-content">Dalawang asawa nang sabay-sabay.</td>
+                        <td class="text-content">Legal na problema, emosyonal na kabalintunaan, hindi pantay-pantay na pagmamahal.</td>
+                        <td class="text-content">Pantay na pagmamahal sa lahat, walang legal na hadlang.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/bigamy/300/200.jpg" alt="Bigamy"></td>
+                    </tr>
+                    
+                    <tr class="reason-row" data-reason="3">
+                        <td><strong>Ex Era</strong></td>
+                        <td class="text-content">Naging relasyon na ngayon ay hiwalay na.</td>
+                        <td class="text-content">Trust issues, panghihinayang, emosyonal na pinsala.</td>
+                        <td class="text-content">Mas mataas na antas ng tiwala, walang panghihinayang.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/ex/300/200.jpg" alt="Ex Relationship"></td>
+                    </tr>
+                    
+                    <tr class="reason-row" data-reason="4">
+                        <td><strong>Traditional Closed Relationship</strong></td>
+                        <td class="text-content">Isang lalaki, isang babae na nakatali sa eksklusibong relasyon.</td>
+                        <td class="text-content">Limitadong kaligayahan, hindi makakaranas ng iba't ibang uri ng pagmamahal.</td>
+                        <td class="text-content">Malawak na pagkakataon para sa iba't ibang uri ng pagmamahal.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/closed/300/200.jpg" alt="Closed Relationship"></td>
+                    </tr>
+                    
+                    <tr class="reason-row" data-reason="5">
+                        <td><strong>Open Relationship</strong></td>
+                        <td class="text-content">Maraming mga partner na may mutual na respeto at komunikasyon.</td>
+                        <td class="text-content">Kailangan ng bukas na komunikasyon, tiwala, at pag-unawa.</td>
+                        <td class="text-content">Mas malawak na mundo ng pagmamahal, mas malaking kaligayahan.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/open/300/200.jpg" alt="Open Relationship"></td>
+                    </tr>
+                    
+                    <tr class="reason-row" data-reason="6">
+                        <td><strong>Concubinage/Polygamy</strong></td>
+                        <td class="text-content">Isang lalaki, maraming babae na hindi kasama sa legal na kasal.</td>
+                        <td class="text-content">Emosyonal na pinsala, hindi pantay na pagmamahal, legal na problema.</td>
+                        <td class="text-content">Pantay na pagmamahal sa lahat, walang legal na hadlang.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/polygamy/300/200.jpg" alt="Polygamy"></td>
+                    </tr>
+                    
+                    <tr class="reason-row" data-reason="7">
+                        <td><strong>Adultery</strong></td>
+                        <td class="text-content">Ang pagiging disloyal sa isang partner.</td>
+                        <td class="text-content">Pagkawala ng tiwala, emosyonal na pinsala, pagbagsak ng relasyon.</td>
+                        <td class="text-content">Walang pagkawala ng tiwala dahil sa bukas na komunikasyon.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/adultery/300/200.jpg" alt="Adultery"></td>
+                    </tr>
+                    
+                    <tr class="reason-row" data-reason="8">
+                        <td><strong>Third Party</strong></td>
+                        <td class="text-content">Ang pagdating ng ikatlong tao sa isang relasyon.</td>
+                        <td class="text-content">Konpliksyon, emosyonal na kaguluhan, pagbagsak ng relasyon.</td>
+                        <td class="text-content">Sa open relationship, lahat ay nakikipagtulungan at nagtutulong-tulong.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/thirdparty/300/200.jpg" alt="Third Party"></td>
+                    </tr>
+                    
+                    <tr class="reason-row" data-reason="9">
+                        <td><strong>Lack of Trust</strong></td>
+                        <td class="text-content">Hindi pagtitiwala sa partner.</td>
+                        <td class="text-content">Stress, away, paghihiwalay.</td>
+                        <td class="text-content">Mas mataas na antas ng tiwala dahil sa bukas na komunikasyon.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/trust/300/200.jpg" alt="Lack of Trust"></td>
+                    </tr>
+                    
+                    <tr class="reason-row" data-reason="10">
+                        <td><strong>Happiness and Fulfillment</strong></td>
+                        <td class="text-content">Ang paghahanap ng kaligayahan sa isang relasyon.</td>
+                        <td class="text-content">Limitadong kaligayahan, hindi makakaranas ng iba't ibang uri ng pagmamahal.</td>
+                        <td class="text-content">Mas malawak na pagkakataon para sa iba't ibang uri ng kaligayahan.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/happiness/300/200.jpg" alt="Happiness"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <footer>
+            <p>"Sa open relationship, ang bawat isa ay may opsyon para sa kaligayahan at pag-unlad."</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const rows = document.querySelectorAll('.reason-row');
+            
+            rows.forEach(row => {
+                row.addEventListener('click', function() {
+                    const imageCell = this.querySelector('.image-cell img');
+                    const textContents = this.querySelectorAll('.text-content');
+                    
+                    // Toggle image visibility
+                    if (imageCell.style.display === 'none' || imageCell.style.display === '') {
+                        imageCell.style.display = 'block';
+                        
+                        // Apply effects to text
+                        textContents.forEach(text => {
+                            text.classList.add('glow-effect', 'color-cycle');
+                            
+                            // Add voice button after 2 seconds
+                            setTimeout(() => {
+                                if (!text.nextElementSibling || !text.nextElementSibling.classList.contains('voice-button')) {
+                                    const voiceButton = document.createElement('button');
+                                    voiceButton.textContent = 'Dinigin ang Teksto';
+                                    voiceButton.className = 'voice-button';
+                                    
+                                    voiceButton.addEventListener('click', function(e) {
+                                        e.stopPropagation();
+                                        speakText(text.textContent);
+                                    });
+                                    
+                                    text.parentNode.insertBefore(voiceButton, text.nextSibling);
+                                }
+                            }, 2000);
+                        });
+                    } else {
+                        imageCell.style.display = 'none';
+                        textContents.forEach(text => {
+                            text.classList.remove('glow-effect', 'color-cycle');
+                            if (text.nextElementSibling && text.nextElementSibling.classList.contains('voice-button')) {
+                                text.nextElementSibling.remove();
+                            }
+                        });
+                    }
+                });
+            });
+            
+            // Text-to-Speech Function
+            function speakText(text) {
+                if ('speechSynthesis' in window) {
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    utterance.lang = 'tl-PH'; // Tagalog language
+                    utterance.rate = 0.8; // Slightly slower for better understanding
+                    speechSynthesis.speak(utterance);
+                } else {
+                    alert('Ang iyong browser ay hindi suportado ng text-to-speech feature.');
+                }
+            }
+        });
+    </script>
+</body>
+</html>
